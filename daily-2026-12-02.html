@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>일본 SNS·X 모니터링 일일 보고 2026-12-02</title>
+<style>
+  :root { --bg:#f7f8fa; --card:#fff; --ink:#1f2328; --sub:#59636e; --line:#e5e7eb; --accent:#2563eb; --pos:#15803d; --neg:#b91c1c; --neu:#6b7280; --warn:#b45309; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:14px/1.6 -apple-system,"Segoe UI","Malgun Gothic","Apple SD Gothic Neo",sans-serif; }
+  .wrap { max-width:1080px; margin:0 auto; padding:24px 16px 48px; }
+  header h1 { font-size:22px; margin:0 0 4px; }
+  header .meta { color:var(--sub); font-size:13px; }
+  .status { display:flex; flex-wrap:wrap; gap:6px; margin:10px 0 0; }
+  .chip { display:inline-block; padding:2px 10px; border-radius:999px; font-size:12px; background:#eef2ff; color:#3730a3; border:1px solid #e0e7ff; }
+  .chip.ok { background:#ecfdf5; color:#065f46; border-color:#d1fae5; }
+  .chip.warn { background:#fffbeb; color:#92400e; border-color:#fde68a; }
+  .chip.bad { background:#fef2f2; color:#991b1b; border-color:#fecaca; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px 20px; margin:16px 0; }
+  section h2 { font-size:17px; margin:0 0 12px; }
+  section h3 { font-size:14px; margin:16px 0 8px; color:var(--sub); }
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin:4px 0 12px; }
+  .kpi { border:1px solid var(--line); border-radius:10px; padding:10px 12px; }
+  .kpi .v { font-size:22px; font-weight:700; }
+  .kpi .l { font-size:12px; color:var(--sub); }
+  ul { margin:6px 0; padding-left:20px; }
+  li { margin:3px 0; }
+  table { width:100%; border-collapse:collapse; font-size:13px; margin:6px 0; }
+  th, td { border-bottom:1px solid var(--line); padding:7px 8px; text-align:left; vertical-align:top; }
+  th { background:#f3f4f6; font-weight:600; white-space:nowrap; }
+  td.num, th.num { text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums; }
+  .q { color:#374151; }
+  .q::before { content:"「"; } .q::after { content:"」"; }
+  .tag { display:inline-block; font-size:11px; padding:0 6px; border-radius:4px; background:#f3f4f6; color:#374151; margin-right:4px; }
+  .tag.yt { background:#fee2e2; color:#991b1b; } .tag.tt { background:#e0f2fe; color:#075985; } .tag.ig { background:#fce7f3; color:#9d174d; } .tag.x { background:#e5e7eb; color:#111827; }
+  .pos { color:var(--pos); } .neg { color:var(--neg); } .neu { color:var(--neu); }
+  a { color:var(--accent); text-decoration:none; word-break:break-all; } a:hover { text-decoration:underline; }
+  .note { color:var(--sub); font-size:12px; }
+  .warnbox { background:#fffbeb; border:1px solid #fde68a; border-radius:8px; padding:8px 12px; color:#92400e; font-size:13px; }
+  footer { color:var(--sub); font-size:12px; text-align:center; margin-top:24px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>일본 SNS·X 모니터링 일일 보고 (2026-12-02, 수)</h1>
+    <div class="meta">생성 11:29 KST · 모드 B · 늦은 날(11:17 시작, 수집 11:30 마감) · 기간: YouTube·X 48h, TikTok·Instagram 24h/7일</div>
+    <div class="status"><span class="chip warn">늦은 날 · 11:17 시작 · 수집 11:30 마감</span> <span class="chip warn">YouTube 미수집</span> <span class="chip warn">TikTok 1/12 (메디큐브만)</span> <span class="chip warn">Instagram 메디큐브만 (ナンバーズイン 0)</span> <span class="chip warn">TT 저장수·IG 조회수 미수집</span> <span class="chip warn">X 축소 실행 (주제어·미기재 건너뜀)</span> <span class="chip">모드 B · 충돌 없음</span></div>
+    <div class="warnbox" style="margin-top:8px">루틴이 11:17에 시작돼(늦은 날) YouTube는 마감(11:00)이 지나 건너뛰었고, TikTok·Instagram은 11:30까지 메디큐브만 모았어요. 경쟁 11개 브랜드 SNS 수치는 「미수집」이에요. X도 축소 실행이라 주제어 검색과 브랜드명 미기재 단계가 빠졌어요.</div>
+  </header>
+
+  <section id="s1"><h2>1. 핵심 요약</h2>
+    <div class="kpis"><div class="kpi"><div class="v">2</div><div class="l">자사 X 1만+ (48h)</div></div><div class="kpi"><div class="v">1</div><div class="l">자사 X 1만+ 부정</div></div><div class="kpi"><div class="v">10</div><div class="l">자사 SNS (IG 24h 3·YT 미수집·TT 24h 7)</div></div><div class="kpi"><div class="v">4</div><div class="l">경쟁사 X 브랜드 글 1만+</div></div><div class="kpi"><div class="v">0</div><div class="l">X 100만+ (verify 전)</div></div></div>
+    <ul><li>TikTok(메디큐브만) 7일 조회 1위: 메가와리 세트 구매 영상 「미용기기까지 약 1만 엔, 메디큐브 적자 나겠다」(@i_plli_z, 28.4만, 좋아요 2.15만, PR 아님). 어제 27.1만에서 더 늘었어요. <a href="https://www.tiktok.com/@i_plli_z/video/7712404136376945927" target="_blank" rel="noopener">열기</a></li><li>TikTok 2·3위는 메디큐브 PR: 「고1 때 메이크업 재현」(@ayuayu._.y, 23.8만), 데일리 케어 소개(@ko_suke27, 19.0만). <a href="https://www.tiktok.com/@ayuayu._.y/video/7712087681466928390" target="_blank" rel="noopener">열기1</a> <a href="https://www.tiktok.com/@ko_suke27/video/7712405289890336018" target="_blank" rel="noopener">열기2</a></li><li>자사 TikTok 24h 크리에이터 글 7건. 1위는 광택 피부 메이크업 강좌 PR(@mizukingmaru, 3.8만). <a href="https://www.tiktok.com/@mizukingmaru/video/7714303844510862599" target="_blank" rel="noopener">열기</a></li><li>표현 주의: 메디큐브 PR 영상 캡션에 「絶対崩れない」(@yunochi_05_n, 7,176). <a href="https://www.tiktok.com/@yunochi_05_n/video/7714307613713796360" target="_blank" rel="noopener">열기</a></li><li>자사 Instagram 24h 크리에이터 글 3건, 7일 13건(조회수는 미수집). 7일 좋아요 1위는 원영 브러시 미니 소개(@lipsjp, 좋아요 7,461). <a href="https://www.instagram.com/p/DgPys4mtcLF/" target="_blank" rel="noopener">열기</a></li><li>자사 X 1만+ 2건(긍정 1, 부정 1). 위험: 메가와리 메디큐브 괄사 크림 「펌프가 거의 안 나온다」 부정 글이 어제 17.7만에서 55.0만으로 커졌어요(@cat_abcx). <a href="https://x.com/cat_abcx/status/2127399995775340827" target="_blank" rel="noopener">열기</a></li><li>자사 X 긍정: 메디큐브 미용기기 사용 팁, 눈매가 달라진다는 글(@koto_5645, 2.3만). <a href="https://x.com/koto_5645/status/2127263854476341454" target="_blank" rel="noopener">열기</a></li><li>경쟁사 X 1만+ 브랜드 글 4건(Anua 2, Numbuzin 1, Celladix 1). 1위는 메가와리 PDRN 세럼을 메디큐브와 Anua 중 고민하는 글(4.7만). <a href="https://x.com/my_favorite_tea/status/2127714869013336175" target="_blank" rel="noopener">열기</a></li><li>「재확인」: Numbuzin 5번 버블팩 글이 18.2만으로 1만을 넘었어요. <a href="https://x.com/yumechan_0130/status/2127340274217308212" target="_blank" rel="noopener">열기</a></li></ul>
+  </section>
+
+  <section id="s2"><h2>2. SNS 브랜드 현황</h2>
+    <table><tr><th>브랜드</th><th class="num">YT 48h</th><th class="num">TT 24h</th><th class="num">IG 24h</th><th class="num">TT 7일</th><th class="num">IG 7일</th></tr><tr><td>메디큐브(자사)</td><td>미수집</td><td class="num">7</td><td class="num">3</td><td class="num">29</td><td class="num">13</td></tr><tr><td>Anua</td><td>미수집</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td></tr><tr><td>VT</td><td>미수집</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td></tr><tr><td>d'Alba</td><td>미수집</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td></tr><tr><td>Manyo</td><td>미수집</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td></tr><tr><td>Numbuzin</td><td>미수집</td><td class="num">미수집</td><td class="num">0</td><td class="num">미수집</td><td class="num">0</td></tr><tr><td>Celladix</td><td>미수집</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td></tr><tr><td>Celimax</td><td>미수집</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td></tr><tr><td>BIOHEAL BOH</td><td>미수집</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td></tr><tr><td>Torriden</td><td>미수집</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td></tr><tr><td>Rejuran</td><td>미수집</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td></tr><tr><td>COSRX</td><td>미수집</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td></tr></table>
+  </section>
+
+  <section id="s3"><h2>3. 자사 TikTok·Instagram 상위 건</h2>
+    <h3>TikTok 조회수 상위 3</h3>
+    <table><tr><th>플랫폼</th><th>원문</th><th>계정</th><th class="num">조회</th><th class="num">좋아요 / 저장</th><th>게시(KST)</th><th>링크</th></tr><tr><td><span class="tag tt">TikTok</span></td><td><span class="q">美顔器ついてて約1万円はすごすぎる。。メディキューブさん赤字なるよ、、 . . </span></td><td>@i_plli_z</td><td class="num">283,900</td><td class="num">21,500 / -</td><td>11-26 18:07</td><td><a href="https://www.tiktok.com/@i_plli_z/video/7712404136376945927" target="_blank" rel="noopener">열기</a></td></tr><tr><td><span class="tag tt">TikTok</span></td><td><span class="q">高１の時メイク‼️完全再現‼️してみたよ #メディキューブ #PR #Qoo10</span> <span class="note">PR</span></td><td>@ayuayu._.y</td><td class="num">237,600</td><td class="num">2,011 / -</td><td>11-26 18:00</td><td><a href="https://www.tiktok.com/@ayuayu._.y/video/7712087681466928390" target="_blank" rel="noopener">열기</a></td></tr><tr><td><span class="tag tt">TikTok</span></td><td><span class="q">毎日のケアに取り入れやすいから良ければぜひ使ってみてね。 #メディキューブ #ア</span> <span class="note">PR</span></td><td>@ko_suke27</td><td class="num">189,800</td><td class="num">1,252 / -</td><td>11-26 18:11</td><td><a href="https://www.tiktok.com/@ko_suke27/video/7712405289890336018" target="_blank" rel="noopener">열기</a></td></tr></table>
+    <h3>Instagram 조회수 상위 3</h3>
+    <table><tr><th>플랫폼</th><th>원문</th><th>계정</th><th class="num">조회</th><th class="num">좋아요 / 저장</th><th>게시(KST)</th><th>링크</th></tr><tr><td colspan="7">없음</td></tr></table>
+    <p class="note">Instagram 저장수는 비공개라 「-」. 「약」이 붙은 조회수는 프로필 릴스 탭의 반올림 값.</p>
+  </section>
+
+  <section id="s4"><h2>4. TikTok 조회수 상위 10 (7일)</h2>
+    <p class="note">늦은 날이라 TikTok은 메디큐브만 수집했어요. 아래는 메디큐브 글만의 순위예요.</p>
+    <table><tr><th class="num">순위</th><th>브랜드</th><th>계정</th><th class="num">조회</th><th class="num">좋아요</th><th class="num">저장</th><th>원문</th><th>게시(KST)</th><th>링크</th></tr><tr><td class="num">1</td><td>메디큐브(자사)</td><td>@i_plli_z</td><td class="num">283,900</td><td class="num">21,500</td><td class="num">-</td><td><span class="q">美顔器ついてて約1万円はすごすぎる。。メディキューブさん赤字なるよ、、 . . </span></td><td>11-26 18:07</td><td><a href="https://www.tiktok.com/@i_plli_z/video/7712404136376945927" target="_blank" rel="noopener">열기</a></td></tr><tr><td class="num">2</td><td>메디큐브(자사)</td><td>@ayuayu._.y</td><td class="num">237,600</td><td class="num">2,011</td><td class="num">-</td><td><span class="q">高１の時メイク‼️完全再現‼️してみたよ #メディキューブ #PR #Qoo10</span> <span class="note">PR</span></td><td>11-26 18:00</td><td><a href="https://www.tiktok.com/@ayuayu._.y/video/7712087681466928390" target="_blank" rel="noopener">열기</a></td></tr><tr><td class="num">3</td><td>메디큐브(자사)</td><td>@ko_suke27</td><td class="num">189,800</td><td class="num">1,252</td><td class="num">-</td><td><span class="q">毎日のケアに取り入れやすいから良ければぜひ使ってみてね。 #メディキューブ #ア</span> <span class="note">PR</span></td><td>11-26 18:11</td><td><a href="https://www.tiktok.com/@ko_suke27/video/7712405289890336018" target="_blank" rel="noopener">열기</a></td></tr><tr><td class="num">4</td><td>메디큐브(자사)</td><td>@xjllvg</td><td class="num">112,100</td><td class="num">321</td><td class="num">-</td><td><span class="q">りんの冬のスキンケア🥰✨️✨️#メディキューブ #PR #Qoo10 #スキン</span> <span class="note">PR</span></td><td>11-28 21:12</td><td><a href="https://www.tiktok.com/@xjllvg/video/7713194002262002951" target="_blank" rel="noopener">열기</a></td></tr><tr><td class="num">5</td><td>메디큐브(자사)</td><td>@_ren.0715</td><td class="num">84,400</td><td class="num">3,247</td><td class="num">-</td><td><span class="q">またメガ割買ってしまったーー今年最後だからお得って聞いたから、、使って見た感想な</span></td><td>11-26 07:00</td><td><a href="https://www.tiktok.com/@_ren.0715/video/7712232281938644245" target="_blank" rel="noopener">열기</a></td></tr><tr><td class="num">6</td><td>메디큐브(자사)</td><td>@mizukingmaru</td><td class="num">38,300</td><td class="num">1,390</td><td class="num">-</td><td><span class="q">ツヤ肌どうやって作ってるの？ってめちゃめちゃ聞かれるから👂🏻💖今日はみづき</span> <span class="note">PR</span></td><td>12-01 20:58</td><td><a href="https://www.tiktok.com/@mizukingmaru/video/7714303844510862599" target="_blank" rel="noopener">열기</a></td></tr><tr><td class="num">7</td><td>메디큐브(자사)</td><td>@lipsjp</td><td class="num">35,900</td><td class="num">1,290</td><td class="num">-</td><td><span class="q">ウォニョンブラシのミニが出たよぉぉぉ🥹🎀💖 #medicube #メディキ</span></td><td>11-27 14:08</td><td><a href="https://www.tiktok.com/@lipsjp/video/7712713640956153109" target="_blank" rel="noopener">열기</a></td></tr><tr><td class="num">8</td><td>메디큐브(자사)</td><td>@_alice.1125_</td><td class="num">24,600</td><td class="num">61</td><td class="num">-</td><td><span class="q">メイク前の垢抜けルーティン🫧 最近乾燥で肌がザラつくし、 寝不足や忙しさで夜の</span> <span class="note">PR</span></td><td>11-30 18:25</td><td><a href="https://www.tiktok.com/@_alice.1125_/video/7713893297076407604" target="_blank" rel="noopener">열기</a></td></tr><tr><td class="num">9</td><td>메디큐브(자사)</td><td>@salt__.xx</td><td class="num">23,100</td><td class="num">1,711</td><td class="num">-</td><td><span class="q">ずーーっっと愛用してるmedicubeの美顔器♡.°冬は特におすすめだよ！⛄️ </span> <span class="note">PR</span></td><td>11-25 19:13</td><td><a href="https://www.tiktok.com/@salt__.xx/video/7712050276513123592" target="_blank" rel="noopener">열기</a></td></tr><tr><td class="num">10</td><td>메디큐브(자사)</td><td>@tira.a</td><td class="num">20,600</td><td class="num">540</td><td class="num">-</td><td><span class="q">メディキューブの美顔器のためにセット２つ買ったよ〜४*ପ꒰⑅•ᴗ•｡꒱໊੭♡ #</span></td><td>11-27 17:41</td><td><a href="https://www.tiktok.com/@tira.a/video/7712768518814502152" target="_blank" rel="noopener">열기</a></td></tr></table>
+  </section>
+
+  <section id="s5"><h2>5. TikTok 저장수 상위 10</h2>
+    <p class="note">미수집: 늦은 날(11:17 시작)이라 TikTok 저장수 단계를 건너뛰었어요.</p>
+  </section>
+
+  <section id="s6"><h2>6. Instagram 조회수 상위 10</h2>
+    <table><tr><th class="num">순위</th><th>브랜드</th><th>계정</th><th class="num">조회</th><th class="num">좋아요</th><th>분석(열어 본 내용)</th><th>게시(KST)</th><th>링크</th></tr></table>
+    <p class="note">미수집: 늦은 날이라 릴스 탭 조회수 읽기와 게시물 열람을 건너뛰었어요(Sort Feed 패널 조회수도 0건).</p>
+  </section>
+
+  <section id="s7"><h2>7. Instagram 좋아요 상위 10</h2>
+    <table><tr><th class="num">순위</th><th>브랜드</th><th>계정</th><th class="num">좋아요</th><th class="num">조회</th><th>원문</th><th>게시(KST)</th><th>링크</th></tr><tr><td class="num">1</td><td>메디큐브(자사)</td><td>@lipsjp</td><td class="num">7,461</td><td class="num">-</td><td><span class="q">@lipsjp ♡コスメや美容に関するお悩み・こんな投稿がしてほしい！などのリク</span></td><td>11-27 14:15</td><td><a href="https://www.instagram.com/p/DgPys4mtcLF/" target="_blank" rel="noopener">열기</a></td></tr><tr><td class="num">2</td><td>메디큐브(자사)</td><td>@k89782</td><td class="num">5,838</td><td class="num">-</td><td><span class="q">メガ割買ってよかったミニチュアウォニョンブラシ🍒 こういうスマホグリップあんま</span></td><td>11-25 21:11</td><td><a href="https://www.instagram.com/p/DgKfk9hSneX/" target="_blank" rel="noopener">열기</a></td></tr><tr><td class="num">3</td><td>메디큐브(자사)</td><td>@totsugeki_cosme</td><td class="num">4,225</td><td class="num">-</td><td><span class="q">ウォニョンブラシからついにスマホグリップが登場！！⭐️🍒 メガ割期間にぜひ！！</span></td><td>11-28 18:01</td><td><a href="https://www.instagram.com/p/DgR4nCmzgjY/" target="_blank" rel="noopener">열기</a></td></tr><tr><td class="num">4</td><td>메디큐브(자사)</td><td>@salt__.xx</td><td class="num">4,157</td><td class="num">-</td><td><span class="q">ずーーっっと愛用してるmedicubeの美顔器♡.°冬は特におすすめだよ！⛄️ </span> <span class="note">PR</span></td><td>11-25 19:16</td><td><a href="https://www.instagram.com/p/DgKSucGvLw9/" target="_blank" rel="noopener">열기</a></td></tr><tr><td class="num">5</td><td>메디큐브(자사)</td><td>@kosuke.no.nitijo</td><td class="num">2,689</td><td class="num">-</td><td><span class="q">毎日のケアに取り入れやすいから良ければぜひ使ってみてね。 #メディキューブ #ア</span> <span class="note">PR</span></td><td>11-26 18:23</td><td><a href="https://www.instagram.com/p/DgMxd7pPVmv/" target="_blank" rel="noopener">열기</a></td></tr><tr><td class="num">6</td><td>메디큐브(자사)</td><td>@ayuayu._.y</td><td class="num">751</td><td class="num">-</td><td><span class="q">‼️完全版‼️ 高１の時メイク再現してみた！#メディキューブ #pr #qoo1</span> <span class="note">PR</span></td><td>11-25 18:08</td><td><a href="https://www.instagram.com/p/DgKK3FBRfyJ/" target="_blank" rel="noopener">열기</a></td></tr><tr><td class="num">7</td><td>메디큐브(자사)</td><td>@mimi_beauty.official</td><td class="num">745</td><td class="num">-</td><td><span class="q">メディキューブのりぼんチェリーコーム可愛すぎない？🍒 これは使うたびに気分上が</span></td><td>11-27 18:00</td><td><a href="https://www.instagram.com/p/DgPTxQXN-JQ/" target="_blank" rel="noopener">열기</a></td></tr><tr><td class="num">8</td><td>메디큐브(자사)</td><td>@l0veryou.th</td><td class="num">171</td><td class="num">-</td><td><span class="q">メイク前skin care..♡#PR #medicube #メディキューブ #</span> <span class="note">PR</span></td><td>11-30 17:41</td><td><a href="https://www.instagram.com/p/DgW_vBzPdrx/" target="_blank" rel="noopener">열기</a></td></tr><tr><td class="num">9</td><td>메디큐브(자사)</td><td>@koma_mimi</td><td class="num">4</td><td class="num">-</td><td><span class="q">毛穴が気になっていたので、今回Qoo10メガ割でmedicubeのグリシルグリシ</span></td><td>12-01 13:01</td><td><a href="https://www.instagram.com/p/DgZEdMgT9L9/" target="_blank" rel="noopener">열기</a></td></tr><tr><td class="num">10</td><td>메디큐브(자사)</td><td>@haruna_4002</td><td class="num">3</td><td class="num">-</td><td><span class="q">毎日ノーファンデ生活女子の朝スキンケアルーティン🫧 ファンデ塗るとヨレて 逆に</span> <span class="note">PR</span></td><td>12-01 20:22</td><td><a href="https://www.instagram.com/p/DgZ2x9Sh0ay/" target="_blank" rel="noopener">열기</a></td></tr></table>
+    <p class="note">조회수 상위 10과 겹치는 글은 빼고 다음 순위로 채웠어요. 전체 목록은 sns\igtt-2026-12-02.json.</p>
+  </section>
+
+  <section id="s8"><h2>8. YouTube 조회수 상위 10 (48h)</h2>
+    <p class="note">미수집: 루틴이 11:17에 시작돼 YouTube 마감(11:00)이 지났어요.</p>
+    <table><tr><th class="num">순위</th><th>브랜드</th><th>채널</th><th class="num">조회</th><th>제목</th><th>게시(KST)</th><th>링크</th></tr></table>
+  </section>
+
+  <section id="s9"><h2>9. 자사 X (메디큐브)</h2>
+    <p>1만+ 글 <b>2건</b>(긍정 1·중립 0·부정 1) · 100만+ 0건 · PR 해시태그 글 10건</p>
+    <table><tr><th>계정</th><th class="num">조회</th><th>감성</th><th>내용</th><th>게시(KST)</th><th>링크</th></tr><tr><td>@cat_abcx</td><td class="num">550,476</td><td><span class="neg">부정</span></td><td>메가와리 메디큐브 괄사 크림 펌프가 거의 안 나온다는 글<br><span class="q">メガ割で購入したメディキューブのかっさクリーム。 今日初めて開封したんだけれど中</span></td><td>11-30 22:50</td><td><a href="https://x.com/cat_abcx/status/2127399995775340827" target="_blank" rel="noopener">열기</a></td></tr><tr><td>@koto_5645</td><td class="num">23,036</td><td><span class="pos">긍정</span></td><td>메디큐브 미안기 사용 팁, 눈매가 확 달라진다는 글<br><span class="q">メディキューブの美顔器持ってる人、ここスルーするのもったいない。目の開き具合えぐ</span></td><td>11-30 13:50</td><td><a href="https://x.com/koto_5645/status/2127263854476341454" target="_blank" rel="noopener">열기</a></td></tr></table>
+  </section>
+
+  <section id="s10"><h2>10. 경쟁사 X (verify 전)</h2>
+    <table><tr><th>브랜드</th><th class="num">1만+ 글</th><th class="num">100만+</th><th class="num">최대 도달</th><th class="num">긍정/중립/부정</th></tr><tr><td>Anua</td><td class="num">2</td><td class="num">0</td><td class="num">47,328</td><td class="num">1/1/0</td></tr><tr><td>Celladix</td><td class="num">1</td><td class="num">0</td><td class="num">10,522</td><td class="num">1/0/0</td></tr><tr><td>Numbuzin</td><td class="num">1</td><td class="num">0</td><td class="num">41,889</td><td class="num">1/0/0</td></tr><tr><td>Manyo</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">0/0/0</td></tr><tr><td>SKIN1004</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">0/0/0</td></tr></table>
+    <p class="note">reach_1m_count 0(브랜드·주제 합산, verify 전).</p>
+    <h3>1만+ 브랜드 글</h3>
+    <table><tr><th>브랜드</th><th>계정</th><th class="num">도달</th><th>감성</th><th>내용</th><th>링크</th></tr><tr><td>Anua</td><td>@my_favorite_tea</td><td class="num">47,328</td><td><span class="pos">긍정</span></td><td>메가와리 PDRN 세럼, 메디큐브 vs Anua 비교 고민 글<br><span class="q">PDRNだとこっちも気になる…さっきのメディキューブのは濃いめらしく敏感肌さんに</span></td><td><a href="https://x.com/my_favorite_tea/status/2127714869013336175" target="_blank" rel="noopener">열기</a></td></tr><tr><td>Numbuzin</td><td>@modelpress</td><td class="num">41,889</td><td><span class="pos">긍정</span></td><td>modelpress 인터뷰: 캬바쿠라 종사자 건조 대책에 numbuzin 2번·5번<br><span class="q">【「CHANCE ＆ CHANGE」インタビュー】 人気キャバ嬢の乾燥対策☃❄ </span></td><td><a href="https://x.com/modelpress/status/2127658959053926406" target="_blank" rel="noopener">열기</a></td></tr><tr><td>Anua</td><td>@kazupoo_97</td><td class="num">31,226</td><td><span class="neu">중립</span></td><td>大橋くん, 이제 Anua 모델이 아니냐며 아쉬워하는 글<br><span class="q">大橋くんもうアヌアじゃないんだ🥺</span></td><td><a href="https://x.com/kazupoo_97/status/2127739236044693627" target="_blank" rel="noopener">열기</a></td></tr><tr><td>Celladix</td><td>@uru_ru_picako</td><td class="num">10,522</td><td><span class="pos">긍정</span></td><td>Celladix 메가와리 마지막 날 라이브 쇼핑 추천 글<br><span class="q">メガ割最終日セラディックスのライブショッピングはまじで破格だから見逃すな！🔥 </span></td><td><a href="https://x.com/uru_ru_picako/status/2127692313032061183" target="_blank" rel="noopener">열기</a></td></tr><tr><td>Anua</td><td>@bearo6ll</td><td class="num">11,776</td><td><span class="neu">중립</span></td><td><span class="q">ハィ、ドパドパ😻😻なオリグロ購入品 乾燥が止まらないからメイク中に使う用にA</span> <span class="chip warn">재확인 -→11,776</span></td><td><a href="https://x.com/bearo6ll/status/2127425927793750409" target="_blank" rel="noopener">열기</a></td></tr><tr><td>Anua</td><td>@03akkkk</td><td class="num">10,392</td><td><span class="neu">중립</span></td><td><span class="q">Qoo10メガポップアップ11/29 20:00- 🛍️ 昨日 運良くキャンセ</span> <span class="chip warn">재확인 -→10,392</span></td><td><a href="https://x.com/03akkkk/status/2127028930674848039" target="_blank" rel="noopener">열기</a></td></tr><tr><td>Numbuzin</td><td>@yumechan_0130</td><td class="num">181,860</td><td><span class="neu">중립</span></td><td><span class="q">とうあ激推しのナンバーズイン5番バブルパックがヤバい。塗って10秒でパック20分</span> <span class="chip warn">재확인 -→181,860</span></td><td><a href="https://x.com/yumechan_0130/status/2127340274217308212" target="_blank" rel="noopener">열기</a></td></tr></table>
+    <h3>부정 글</h3><ul><li>없음</li></ul>
+  </section>
+
+  <section id="s11"><h2>11. 뷰티 키워드 상위 5</h2>
+    <table><tr><th>주제어</th><th class="num">도달</th><th>감성</th><th>내용</th><th>링크</th></tr><tr><td colspan="5">미수집(늦은 날 X 주제어 검색 건너뜀)</td></tr></table>
+  </section>
+
+  <section id="s12"><h2>12. 뷰티 브랜드 도달 상위 5</h2>
+    <table><tr><th>브랜드</th><th class="num">도달</th><th>감성</th><th>내용</th><th>링크</th></tr><tr><td>Anua</td><td class="num">47,328</td><td><span class="pos">긍정</span></td><td>메가와리 PDRN 세럼, 메디큐브 vs Anua 비교 고민 글<br><span class="q">PDRNだとこっちも気になる…さっきのメディキューブのは濃いめらしく敏感肌さんに</span></td><td><a href="https://x.com/my_favorite_tea/status/2127714869013336175" target="_blank" rel="noopener">열기</a></td></tr><tr><td>Numbuzin</td><td class="num">41,889</td><td><span class="pos">긍정</span></td><td>modelpress 인터뷰: 캬바쿠라 종사자 건조 대책에 numbuzin 2번·5번<br><span class="q">【「CHANCE ＆ CHANGE」インタビュー】 人気キャバ嬢の乾燥対策☃❄ </span></td><td><a href="https://x.com/modelpress/status/2127658959053926406" target="_blank" rel="noopener">열기</a></td></tr><tr><td>Anua</td><td class="num">31,226</td><td><span class="neu">중립</span></td><td>大橋くん, 이제 Anua 모델이 아니냐며 아쉬워하는 글<br><span class="q">大橋くんもうアヌアじゃないんだ🥺</span></td><td><a href="https://x.com/kazupoo_97/status/2127739236044693627" target="_blank" rel="noopener">열기</a></td></tr><tr><td>Celladix</td><td class="num">10,522</td><td><span class="pos">긍정</span></td><td>Celladix 메가와리 마지막 날 라이브 쇼핑 추천 글<br><span class="q">メガ割最終日セラディックスのライブショッピングはまじで破格だから見逃すな！🔥 </span></td><td><a href="https://x.com/uru_ru_picako/status/2127692313032061183" target="_blank" rel="noopener">열기</a></td></tr></table>
+  </section>
+
+  <section id="s13"><h2>13. 브랜드명 미기재 건</h2>
+    <p>미수집(늦은 날 X 미기재 1~3단계 건너뜀)</p>
+  </section>
+
+  <footer>Aside 자동 생성 · 원문 인용은 번역하지 않음 · 공식 계정 글은 순위·건수에서 제외</footer>
+</div>
+</body>
+</html>
