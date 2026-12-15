@@ -1,9 +1,10 @@
 # 데일리 자사,경쟁사 SNS 리포트
 
-보고서 19건 · 마지막 갱신 2026-12-10 16:02 KST
+보고서 20건 · 마지막 갱신 2026-12-15 14:08 KST
 
 | 날짜 | 요일 | 파일 |
 | --- | --- | --- |
+| 2026-12-15 | 화 | [daily-2026-12-15.html](https://medicubejp-url.github.io/daily-sns-report/daily-2026-12-15.html) |
 | 2026-12-09 | 수 | [daily-2026-12-09.html](https://medicubejp-url.github.io/daily-sns-report/daily-2026-12-09.html) |
 | 2026-12-09 | 수 | [daily-2026-12-09.pre-xresume.html](https://medicubejp-url.github.io/daily-sns-report/daily-2026-12-09.pre-xresume.html) |
 | 2026-12-07 | 월 | [daily-2026-12-07.html](https://medicubejp-url.github.io/daily-sns-report/daily-2026-12-07.html) |
