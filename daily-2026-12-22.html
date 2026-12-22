@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>일본 SNS·X 모니터링 일일 보고 2026-12-22</title>
+<style>
+  :root { --bg:#f7f8fa; --card:#fff; --ink:#1f2328; --sub:#59636e; --line:#e5e7eb; --accent:#2563eb; --pos:#15803d; --neg:#b91c1c; --neu:#6b7280; --warn:#b45309; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:14px/1.6 -apple-system,"Segoe UI","Malgun Gothic","Apple SD Gothic Neo",sans-serif; }
+  .wrap { max-width:1080px; margin:0 auto; padding:24px 16px 48px; }
+  header h1 { font-size:22px; margin:0 0 4px; }
+  header .meta { color:var(--sub); font-size:13px; }
+  .status { display:flex; flex-wrap:wrap; gap:6px; margin:10px 0 0; }
+  .chip { display:inline-block; padding:2px 10px; border-radius:999px; font-size:12px; background:#eef2ff; color:#3730a3; border:1px solid #e0e7ff; }
+  .chip.ok { background:#ecfdf5; color:#065f46; border-color:#d1fae5; }
+  .chip.warn { background:#fffbeb; color:#92400e; border-color:#fde68a; }
+  .chip.bad { background:#fef2f2; color:#991b1b; border-color:#fecaca; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px 20px; margin:16px 0; }
+  section h2 { font-size:17px; margin:0 0 12px; }
+  section h3 { font-size:14px; margin:16px 0 8px; color:var(--sub); }
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin:4px 0 12px; }
+  .kpi { border:1px solid var(--line); border-radius:10px; padding:10px 12px; }
+  .kpi .v { font-size:22px; font-weight:700; }
+  .kpi .l { font-size:12px; color:var(--sub); }
+  ul { margin:6px 0; padding-left:20px; }
+  li { margin:3px 0; }
+  table { width:100%; border-collapse:collapse; font-size:13px; margin:6px 0; }
+  th, td { border-bottom:1px solid var(--line); padding:7px 8px; text-align:left; vertical-align:top; }
+  th { background:#f3f4f6; font-weight:600; white-space:nowrap; }
+  td.num, th.num { text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums; }
+  .q { color:#374151; }
+  .q::before { content:"「"; } .q::after { content:"」"; }
+  .tag { display:inline-block; font-size:11px; padding:0 6px; border-radius:4px; background:#f3f4f6; color:#374151; margin-right:4px; }
+  .tag.yt { background:#fee2e2; color:#991b1b; } .tag.tt { background:#e0f2fe; color:#075985; } .tag.ig { background:#fce7f3; color:#9d174d; } .tag.x { background:#e5e7eb; color:#111827; }
+  .pos { color:var(--pos); } .neg { color:var(--neg); } .neu { color:var(--neu); }
+  a { color:var(--accent); text-decoration:none; word-break:break-all; } a:hover { text-decoration:underline; }
+  .note { color:var(--sub); font-size:12px; }
+  .warnbox { background:#fffbeb; border:1px solid #fde68a; border-radius:8px; padding:8px 12px; color:#92400e; font-size:13px; }
+  footer { color:var(--sub); font-size:12px; text-align:center; margin-top:24px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>일본 SNS·X 모니터링 일일 보고 (2026-12-22, 화)</h1>
+    <div class="meta">생성 16:49 KST · 모드 B · 기간: YouTube·X 48h, TikTok·Instagram 24h/7일</div>
+    <div class="status"><span class="chip warn">늦은 보고(실행 정지 10:48~16:46)</span> <span class="chip">YouTube 13건</span> <span class="chip warn">TikTok 미수집</span> <span class="chip warn">Instagram 미수집(로그아웃)</span> <span class="chip warn">X 부분(10:47까지)</span></div>
+    <div class="warnbox" style="margin-top:8px">10:48쯤 실행이 멈췄다가 16:46에 다시 이어졌어요(PC 절전 추정). 하드스톱과 14:00 보고 마감이 지나 TikTok·Instagram은 수집하지 못했고, X는 10:47까지 본 것만 들어 있어요. Instagram은 로그아웃 상태라 다음 실행 전에 로그인이 필요해요.</div>
+  </header>
+
+  <section id="s1"><h2>1. 핵심 요약</h2>
+    <div class="kpis"><div class="kpi"><div class="v">미수집</div><div class="l">자사 X 1만+ (48h)</div></div><div class="kpi"><div class="v">미수집</div><div class="l">자사 X 1만+ 부정</div></div><div class="kpi"><div class="v">2</div><div class="l">자사 SNS (IG 미수집·YT 48h 2·TT 미수집)</div></div><div class="kpi"><div class="v">6</div><div class="l">경쟁사 X 브랜드 글 1만+</div></div><div class="kpi"><div class="v">0</div><div class="l">X 100만+ (verify 전)</div></div></div>
+    <ul><li>오늘은 TikTok·Instagram을 수집하지 못했어요(Instagram 로그아웃 + 10:48~16:46 실행 정지). YouTube 48h와 X(10:47까지 부분)만 반영했어요. </li><li>YouTube 48h 13건, 자사 2건: ソウル美容らぼ 올리브영 세일 「메디큐브 핑크 앰플」 쇼츠 452회, まいちー 「medicube 플라센타 콜라겐 크림」 쇼츠 159회(PR). <a href="https://www.youtube.com/shorts/yCR0TF1W1Rw" target="_blank" rel="noopener">열기1</a> <a href="https://www.youtube.com/shorts/jOh7cEtkrS0" target="_blank" rel="noopener">열기2</a></li><li>YouTube 조회 최대: 美男子ヤノ 「【Amazon】2027年、本気で垢抜けるために揃えるアイテムTOP20」 4.5만(Anua·VT·Celimax·BIOHEAL BOH 등장). <a href="https://www.youtube.com/watch?v=BXR9DXZSBLU" target="_blank" rel="noopener">열기</a></li><li>경쟁사 X 최대는 부정 글: @pr_ad_bokumetsu 「Anua·한국 스킨케어만 최고라던 사람 누구냐」, 기초는 일본 대기업이 낫다는 글 20.2만. <a href="https://x.com/pr_ad_bokumetsu/status/2134638219992154375" target="_blank" rel="noopener">열기</a></li><li>Anua PDRN 세럼 추천 @inko135 15.4만(긍정). 「미용액 섞기」 논란 글에서 Anua PDRN 세럼이 원래 조합으로 언급됨(@Cinder_nurse 9.6만, @popoen_ 3.4만). <a href="https://x.com/inko135/status/2134762012022280235" target="_blank" rel="noopener">열기1</a> <a href="https://x.com/Cinder_nurse/status/2134693617973489903" target="_blank" rel="noopener">열기2</a></li><li>Anua 나이트크림 반응 이어짐: 「코스메데코르테 대신 3천 엔이면 듬뿍 바른다」 @mala38_38 2.2만(긍정). <a href="https://x.com/mala38_38/status/2134578302044029296" target="_blank" rel="noopener">열기</a></li><li>자사 X 48h 검색은 미수집. 전일 재확인에서 2건이 1만을 넘었어요: @BuruzonBBA 메디큐브 福袋 楽天PR 1.1만(긍정), @dy2zn 토너패드 입문 고민 중 메디큐브 언급 1.04만(중립). <a href="https://x.com/BuruzonBBA/status/2134629849826574389" target="_blank" rel="noopener">열기1</a> <a href="https://x.com/dy2zn/status/2134093699533692992" target="_blank" rel="noopener">열기2</a></li></ul>
+  </section>
+
+  <section id="s2"><h2>2. SNS 브랜드 현황</h2>
+    <table><tr><th>브랜드</th><th class="num">YT 48h</th><th class="num">TT 24h</th><th class="num">IG 24h</th><th class="num">TT 7일</th><th class="num">IG 7일</th></tr><tr><td>메디큐브(자사)</td><td class="num">2</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td></tr><tr><td>Anua</td><td class="num">2</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td></tr><tr><td>VT</td><td class="num">3</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td></tr><tr><td>d'Alba</td><td class="num">0</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td></tr><tr><td>Manyo</td><td class="num">3</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td></tr><tr><td>Numbuzin</td><td class="num">2</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td></tr><tr><td>Celladix</td><td class="num">1</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td></tr><tr><td>Celimax</td><td class="num">1</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td></tr><tr><td>BIOHEAL BOH</td><td class="num">2</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td></tr><tr><td>Torriden</td><td class="num">1</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td></tr><tr><td>Rejuran</td><td class="num">0</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td></tr><tr><td>COSRX</td><td class="num">1</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td><td class="num">미수집</td></tr></table>
+  </section>
+
+  <section id="s3"><h2>3. 자사 TikTok·Instagram 상위 건</h2>
+    <h3>TikTok 조회수 상위 3</h3>
+    <p class="note">미수집(10:48~16:46 실행 정지로 하드스톱 경과)</p>
+    <h3>Instagram 조회수 상위 3</h3>
+    <table><tr><th>플랫폼</th><th>원문</th><th>계정</th><th class="num">조회</th><th class="num">좋아요 / 저장</th><th>게시(KST)</th><th>링크</th></tr><tr><td colspan="7">미수집(Instagram 로그아웃 + 실행 정지)</td></tr></table>
+    <p class="note">Instagram 저장수는 비공개라 「-」. 「약」이 붙은 조회수는 프로필 릴스 탭의 반올림 값.</p>
+  </section>
+
+  <section id="s4"><h2>4. TikTok 조회수 상위 10 (7일)</h2>
+    <p class="note">TikTok 미수집: 10:47 시작 직후 실행이 16:46까지 멈춰 하드스톱(12:05)이 지났어요.</p>
+    <table><tr><th class="num">순위</th><th>브랜드</th><th>계정</th><th class="num">조회</th><th class="num">좋아요</th><th class="num">저장</th><th>원문</th><th>게시(KST)</th><th>링크</th></tr><tr><td colspan="9">없음</td></tr></table>
+  </section>
+
+  <section id="s5"><h2>5. TikTok 저장수 상위 10</h2>
+    <p class="note">미수집: TikTok을 수집하지 못해 영상 페이지를 열지 않았어요.</p>
+  </section>
+
+  <section id="s6"><h2>6. Instagram 조회수 상위 10</h2>
+    <table><tr><th class="num">순위</th><th>브랜드</th><th>계정</th><th class="num">조회</th><th class="num">좋아요</th><th>분석(열어 본 내용)</th><th>게시(KST)</th><th>링크</th></tr></table>
+    <p class="note">미수집: Instagram이 로그아웃 상태였고(비밀번호 필요) 실행도 10:48~16:46 멈춰 하드스톱(13:15)이 지났어요.</p>
+    <ul></ul>
+  </section>
+
+  <section id="s7"><h2>7. Instagram 좋아요 상위 10</h2>
+    <table><tr><th class="num">순위</th><th>브랜드</th><th>계정</th><th class="num">좋아요</th><th class="num">조회</th><th>원문</th><th>게시(KST)</th><th>링크</th></tr></table>
+    <p class="note">미수집(위와 같은 이유).</p>
+  </section>
+
+  <section id="s8"><h2>8. YouTube 조회수 상위 10 (48h)</h2>
+    <table><tr><th class="num">순위</th><th>브랜드</th><th>채널</th><th class="num">조회</th><th>제목</th><th>게시(KST)</th><th>링크</th></tr><tr><td class="num">1</td><td>Anua·VT·Celimax·BIOHEAL BOH</td><td>美男子ヤノ</td><td class="num">45,261</td><td><span class="q">【Amazon】2027年、本気で垢抜けるために揃えるアイテムTOP20</span></td><td>12-20 21:00</td><td><a href="https://www.youtube.com/watch?v=BXR9DXZSBLU" target="_blank" rel="noopener">열기</a></td></tr><tr><td class="num">2</td><td>Torriden</td><td>がるラッコちゃん</td><td class="num">8,776</td><td><span class="q">【12/23まで】Amazonクリスマスセールでまだ間に合う！ガル民が安いのに手</span> <span class="note">PR</span></td><td>12-21 20:00</td><td><a href="https://www.youtube.com/watch?v=QZ1wicBXneo" target="_blank" rel="noopener">열기</a></td></tr><tr><td class="num">3</td><td>Numbuzin</td><td>はるのハルハル / 하루하루</td><td class="num">1,395</td><td><span class="q">【100名様にプレゼント🎁】大好評につき第2弾‼️韓国CAELAのシャワーオイ</span></td><td>12-21 14:00</td><td><a href="https://www.youtube.com/watch?v=0mQmCYGDgnY" target="_blank" rel="noopener">열기</a></td></tr><tr><td class="num">4</td><td>메디큐브(자사)</td><td>ソウル美容らぼ</td><td class="num">452</td><td><span class="q">【オリーブヤング セール】あと247円で、メディキューブのピンクアンプルがもう1</span></td><td>12-20 18:29</td><td><a href="https://www.youtube.com/shorts/yCR0TF1W1Rw" target="_blank" rel="noopener">열기</a></td></tr><tr><td class="num">5</td><td>VT</td><td>コスメ解剖チャンネル</td><td class="num">248</td><td><span class="q">塗るとチクチク！ チクチクの正体は？【VT リードルショット100】#short</span></td><td>12-21 21:00</td><td><a href="https://www.youtube.com/shorts/6rQtcqz15Lw" target="_blank" rel="noopener">열기</a></td></tr><tr><td class="num">6</td><td>Numbuzin</td><td>りょうまのモチベライフ</td><td class="num">168</td><td><span class="q">【9割が間違える】メンズメイクの正解と不正解</span></td><td>12-21 22:34</td><td><a href="https://www.youtube.com/watch?v=QeYx7EcQQ6A" target="_blank" rel="noopener">열기</a></td></tr><tr><td class="num">7</td><td>메디큐브(자사)</td><td>まいちー🩰 ⌇ コスメとスキンケア</td><td class="num">159</td><td><span class="q">＼ 話題の「塗るフィラー」50,000ppm配合！ぷるんハリ肌ケア💜 ／med</span> <span class="note">PR</span></td><td>12-20 22:18</td><td><a href="https://www.youtube.com/shorts/jOh7cEtkrS0" target="_blank" rel="noopener">열기</a></td></tr><tr><td class="num">8</td><td>Celladix</td><td>さうすSongsouth</td><td class="num">96</td><td><span class="q">敏感脂性肌が毛穴ケアで見直した3つのこと｜摩擦・角栓・化粧水選び</span></td><td>12-21 20:00</td><td><a href="https://www.youtube.com/watch?v=ffyU0hcyUc8" target="_blank" rel="noopener">열기</a></td></tr><tr><td class="num">9</td><td>Manyo</td><td>楽天商品紹介</td><td class="num">85</td><td><span class="q">manyo ガラクナイアシン3.0エッセンス 2,860円 ★4.53／2,48</span></td><td>12-21 08:19</td><td><a href="https://www.youtube.com/shorts/ve8RIKfiOcc" target="_blank" rel="noopener">열기</a></td></tr><tr><td class="num">10</td><td>Anua·Manyo·COSRX</td><td>ぷるぷる隊長</td><td class="num">43</td><td><span class="q">【毛穴汚れ対策】落とすケア＆整えるケアまとめ！汚れのタイプで選ぶスキンケア</span></td><td>12-21 00:24</td><td><a href="https://www.youtube.com/shorts/oHGTgBbWdGA" target="_blank" rel="noopener">열기</a></td></tr></table>
+  </section>
+
+  <section id="s9"><h2>9. 자사 X (메디큐브)</h2>
+    <p class="note">자사 X 48h 검색은 실행 정지로 하지 못했어요(T2 하드스톱 12:40 경과). 아래는 전일 재확인에서 1만을 넘은 글이에요.</p><table><tr><th>계정</th><th class="num">조회</th><th>감성</th><th>내용</th><th>게시(KST)</th><th>링크</th></tr><tr><td>@BuruzonBBA</td><td class="num">11,098</td><td><span class="pos">긍정</span></td><td><span class="q">現品3点+おまけ1点 メディキューブ 肌悩みで選ぶ福袋 🉐2027円送料無料＋</span> <span class="chip warn">재확인 9,788→11,098</span></td><td>12-20 21:39</td><td><a href="https://x.com/BuruzonBBA/status/2134629849826574389" target="_blank" rel="noopener">열기</a></td></tr><tr><td>@dy2zn</td><td class="num">10,377</td><td><span class="neu">중립</span></td><td><span class="q">トナーパッドデビューしたい 低刺激で敏感肌に適したものってありますか？是非皆様の</span> <span class="chip warn">재확인 9,253→10,377</span></td><td>12-19 10:09</td><td><a href="https://x.com/dy2zn/status/2134093699533692992" target="_blank" rel="noopener">열기</a></td></tr></table>
+  </section>
+
+  <section id="s10"><h2>10. 경쟁사 X (verify 전)</h2>
+    <table><tr><th>브랜드</th><th class="num">1만+ 글</th><th class="num">100만+</th><th class="num">최대 도달</th><th class="num">긍정/중립/부정</th></tr><tr><td>Anua</td><td class="num">6</td><td class="num">0</td><td class="num">201,916</td><td class="num">3/2/1</td></tr><tr><td>Celladix</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">0/0/0</td></tr><tr><td>Numbuzin</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">0/0/0</td></tr><tr><td>Manyo</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">0/0/0</td></tr><tr><td>SKIN1004</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">0/0/0</td></tr></table>
+    <p class="note">reach_1m_count 0(브랜드·주제 합산, verify 전). 부분 수집: 10:47까지 브랜드 쿼리만(SKIN1004는 일부) 봤고 주제어는 못 봤어요.</p>
+    <h3>1만+ 브랜드 글</h3>
+    <table><tr><th>브랜드</th><th>계정</th><th class="num">도달</th><th>감성</th><th>내용</th><th>링크</th></tr><tr><td>Anua</td><td>@pr_ad_bokumetsu</td><td class="num">201,916</td><td><span class="neg">부정</span></td><td>&quot;Anua·한국 스킨케어만 최고라던 사람 누구냐&quot;, 기초는 일본 브랜드가 낫다<br><span class="q">だれだよアヌアとか韓国スキンケアしか勝たんって言ったひと 韓国は攻め処方と流行ら</span></td><td><a href="https://x.com/pr_ad_bokumetsu/status/2134638219992154375" target="_blank" rel="noopener">열기</a></td></tr><tr><td>Anua</td><td>@inko135</td><td class="num">153,593</td><td><span class="pos">긍정</span></td><td>&quot;Anua로 고민 중이면 PDRN만 기억하고 가라&quot;<br><span class="q">Anuaで迷ってる人、もうPDRNだけ覚えて帰って。乾燥もツヤ不足も忘れたくなる</span></td><td><a href="https://x.com/inko135/status/2134762012022280235" target="_blank" rel="noopener">열기</a></td></tr><tr><td>Anua</td><td>@Cinder_nurse</td><td class="num">95,537</td><td><span class="neu">중립</span></td><td>&quot;미용액 섞기&quot; 논란에 원래 조합(VT·Anua PDRN·fwee) 체험비 부담 제안<br><span class="q">突然の引用で失礼します。 私が商品代と送料を負担しますので、一度、本来の組み合わ</span></td><td><a href="https://x.com/Cinder_nurse/status/2134693617973489903" target="_blank" rel="noopener">열기</a></td></tr><tr><td>Anua</td><td>@popoen_</td><td class="num">33,948</td><td><span class="neu">중립</span></td><td>&quot;아젤라산이랑 섞으라고 누가 그랬냐&quot;, 일본 메이크업 살롱은 Anua PDRN 비율 높다<br><span class="q">誰がアゼライン酸と混ぜろとwww 韓国のメイクサロンに韓国に行くたび行く私だけど</span></td><td><a href="https://x.com/popoen_/status/2134591504434024616" target="_blank" rel="noopener">열기</a></td></tr><tr><td>Anua</td><td>@mala38_38</td><td class="num">21,670</td><td><span class="pos">긍정</span></td><td>코스메데코르테 대신 3천 엔 Anua 나이트크림이면 듬뿍 바를 수 있다<br><span class="q">コスデコもったいなくてちびちび使ってたから、3000円で買えるのありがたすぎる���</span></td><td><a href="https://x.com/mala38_38/status/2134578302044029296" target="_blank" rel="noopener">열기</a></td></tr><tr><td>Anua</td><td>@soi_beauty</td><td class="num">19,631</td><td><span class="pos">긍정</span></td><td>&quot;Anua 신작 너무 우수, 피부 키우기는 Anua&quot;<br><span class="q">Anuaの新作アイテムまじで優秀すぎる 肌育したいならAnuaです。韓国大手は裏</span></td><td><a href="https://x.com/soi_beauty/status/2134934397757297009" target="_blank" rel="noopener">열기</a></td></tr></table>
+    <h3>부정 글</h3><ul><li>Anua · &quot;Anua·한국 스킨케어만 최고라던 사람 누구냐&quot;, 기초는 일본 브랜드가 낫다 (조회 201,916) <a href="https://x.com/pr_ad_bokumetsu/status/2134638219992154375" target="_blank" rel="noopener">열기</a></li></ul>
+  </section>
+
+  <section id="s11"><h2>11. 뷰티 키워드 상위 5</h2>
+    <table><tr><th>주제어</th><th class="num">도달</th><th>감성</th><th>내용</th><th>링크</th></tr><tr><td colspan="5">미수집(주제어 검색 전 정지)</td></tr></table>
+  </section>
+
+  <section id="s12"><h2>12. 뷰티 브랜드 도달 상위 5</h2>
+    <table><tr><th>브랜드</th><th class="num">도달</th><th>감성</th><th>내용</th><th>링크</th></tr><tr><td>Anua</td><td class="num">201,916</td><td><span class="neg">부정</span></td><td>&quot;Anua·한국 스킨케어만 최고라던 사람 누구냐&quot;, 기초는 일본 브랜드가 낫다<br><span class="q">だれだよアヌアとか韓国スキンケアしか勝たんって言ったひと 韓国は攻め処方と流行ら</span></td><td><a href="https://x.com/pr_ad_bokumetsu/status/2134638219992154375" target="_blank" rel="noopener">열기</a></td></tr><tr><td>Anua</td><td class="num">153,593</td><td><span class="pos">긍정</span></td><td>&quot;Anua로 고민 중이면 PDRN만 기억하고 가라&quot;<br><span class="q">Anuaで迷ってる人、もうPDRNだけ覚えて帰って。乾燥もツヤ不足も忘れたくなる</span></td><td><a href="https://x.com/inko135/status/2134762012022280235" target="_blank" rel="noopener">열기</a></td></tr><tr><td>Anua</td><td class="num">95,537</td><td><span class="neu">중립</span></td><td>&quot;미용액 섞기&quot; 논란에 원래 조합(VT·Anua PDRN·fwee) 체험비 부담 제안<br><span class="q">突然の引用で失礼します。 私が商品代と送料を負担しますので、一度、本来の組み合わ</span></td><td><a href="https://x.com/Cinder_nurse/status/2134693617973489903" target="_blank" rel="noopener">열기</a></td></tr><tr><td>Anua</td><td class="num">33,948</td><td><span class="neu">중립</span></td><td>&quot;아젤라산이랑 섞으라고 누가 그랬냐&quot;, 일본 메이크업 살롱은 Anua PDRN 비율 높다<br><span class="q">誰がアゼライン酸と混ぜろとwww 韓国のメイクサロンに韓国に行くたび行く私だけど</span></td><td><a href="https://x.com/popoen_/status/2134591504434024616" target="_blank" rel="noopener">열기</a></td></tr><tr><td>Anua</td><td class="num">21,670</td><td><span class="pos">긍정</span></td><td>코스메데코르테 대신 3천 엔 Anua 나이트크림이면 듬뿍 바를 수 있다<br><span class="q">コスデコもったいなくてちびちび使ってたから、3000円で買えるのありがたすぎる���</span></td><td><a href="https://x.com/mala38_38/status/2134578302044029296" target="_blank" rel="noopener">열기</a></td></tr></table>
+  </section>
+
+  <section id="s13"><h2>13. 브랜드명 미기재 건</h2>
+    <p>미수집(실행 정지로 하드스톱 경과)</p>
+  </section>
+
+  <footer>Aside 자동 생성 · 원문 인용은 번역하지 않음 · 공식 계정 글은 순위·건수에서 제외</footer>
+</div>
+</body>
+</html>
